@@ -1,0 +1,12 @@
+{
+  "estadoId": 4,
+  "estado": {
+    "nombre": "ACUMULACIÓN TOTAL",
+    "descripcion": "El sistema está saturado. No se pueden abrir nuevos tickets hasta que el staff procese los existentes.",
+    "color": 15548997,
+    "emoji": "🔴",
+    "bloqueado": true
+  },
+  "actualizadoPor": "alex7a76",
+  "timestamp": "2026-06-02T21:48:12.899Z"
+}
